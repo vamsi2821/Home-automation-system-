@@ -1,0 +1,9 @@
+Flask
+speechrecognition
+pyttsx3
+pyautogui
+requests
+beautifulsoup4
+pygame
+schedule
+pyaudio
