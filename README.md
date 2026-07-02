@@ -209,7 +209,7 @@ Before running the application, ensure that:
 
 **Yekkanti Vamsi Krishna Reddy**
 
-GitHub: https://github.com/your-github-username
+GitHub: [vamsi2821](https://github.com/vamsi2821)
 
 ---
 
