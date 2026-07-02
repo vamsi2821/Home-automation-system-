@@ -207,51 +207,6 @@ Ensure that:
   * **Platform Specifics (Mac):**
     The provided build instructions and terminal commands are specific to macOS. Adjust paths accordingly for different environments.
 
----
-
-# Project File Structure
-
-**app.py:** Main application entry point.
-
-**gui.py:** Tkinter graphical user interface for controlling smart devices.
-
-**server.py:** Flask backend providing API endpoints for device control and monitoring.
-
-**utils.py:** Utility functions including device management, environment simulation, scheduling, and activity logging.
-
-**voice_control.py:** Handles voice recognition and voice assistant functionality.
-
-**room_log.txt:** Stores activity logs including device actions and voice commands.
-
-**requirements.txt:** List of required Python libraries.
-
----
-
-# Additional Notes
-
-## Voice Recognition
-
-The project uses the SpeechRecognition library to capture voice commands through the system microphone.
-
-## Text-to-Speech
-
-The pyttsx3 library is used to provide spoken feedback after executing commands.
-
-## Environment Simulation
-
-The application continuously simulates room temperature and humidity values. Auto Mode automatically adjusts supported appliances to maintain the desired environment.
-
-## Scheduling
-
-Users can schedule devices to turn ON or OFF automatically using simple commands such as:
-
-* Light on at 09:00 PM
-* Fan off at 10:30 PM
-
-## Activity Logging
-
-Every user action, voice command, device state change, and scheduled operation is stored in the `room_log.txt` file for future reference.
-
 ## Flask API
 
 The application includes a lightweight Flask server that exposes endpoints for retrieving the current room state and controlling devices programmatically.
