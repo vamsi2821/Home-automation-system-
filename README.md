@@ -1,224 +1,218 @@
 # Smart Voice Assistant – Home Automation System (Python)
 
-This project is a simple Home Automation System implemented in Python. It allows users to control virtual home appliances using voice commands and a graphical user interface (GUI). The system simulates a smart home environment by managing devices, monitoring room conditions, scheduling operations, and providing voice feedback.
+## Overview
 
-It supports:
+Smart Voice Assistant is a Python-based Home Automation System that allows users to control virtual home appliances using voice commands and a graphical user interface (GUI). The project simulates a smart home environment by managing devices, monitoring room conditions, scheduling operations, and providing voice feedback.
 
-**Voice Control:** Control home appliances using voice commands with SpeechRecognition and receive responses using Text-to-Speech (pyttsx3).
-
-**GUI Functionalities:** Control devices manually through a Tkinter-based graphical user interface.
-
-**Device Automation:** Manage multiple virtual smart devices such as Light, TV, AC, Fan, Heater, Music Player, Curtains, and Humidifier.
-
-**Auto Mode:** Automatically controls AC, Fan, Heater, and Humidifier based on the target room temperature and humidity.
-
-**Environment Monitoring:** Simulates room temperature and humidity and allows users to modify environmental settings.
-
-**Task Scheduling:** Schedule appliances to turn ON or OFF automatically at a specified time.
-
-**Music Control:** Play and stop music using voice commands.
-
-**Flask Backend:** Provides REST API endpoints to retrieve device states and control appliances.
-
-**Voice Assistant:** Supports commands such as turning devices ON/OFF, setting temperature and humidity, checking date and time, enabling Auto Mode, and controlling music.
-
-**File Handling:** Stores all device activities, voice commands, and system events in a log file (`room_log.txt`).
+The application combines voice recognition, automation, GUI interaction, and a Flask backend to create an interactive smart home experience.
 
 ---
 
-# Requirements
+## Features
 
-* Python 3.9 or later
-* Tkinter
-* Flask
-* SpeechRecognition
-* PyAudio
-* pyttsx3
-* pygame
-* schedule
-* requests
-* beautifulsoup4
-* pyautogui
-
----
-
-# Setup and Installation
-
-## Clone or Download the Project
-
-Ensure that the project directory contains the following key files:
-
-* app.py
-* gui.py
-* server.py
-* utils.py
-* voice_control.py
-* room_log.txt
-* requirements.txt
+- 🎤 Voice-controlled home automation
+- 🖥️ User-friendly Tkinter GUI
+- 💡 Control multiple smart home devices
+- 🌡️ Automatic temperature and humidity management
+- 📅 Schedule devices to turn ON/OFF automatically
+- 🎵 Music playback using voice commands
+- 🔊 Text-to-Speech responses
+- 🌐 Flask REST API for device control
+- 📝 Activity logging in `room_log.txt`
+- 📊 Real-time room environment simulation
 
 ---
 
-## Install Dependencies
+## Technologies Used
 
-Open the Terminal or Command Prompt and navigate to the project directory.
+- Python 3
+- Tkinter
+- Flask
+- SpeechRecognition
+- PyAudio
+- pyttsx3
+- pygame
+- schedule
+- requests
+- BeautifulSoup4
+- pyautogui
 
-Install the required Python packages using:
+---
+
+## Smart Devices
+
+The system supports the following virtual devices:
+
+- Light
+- Fan
+- Air Conditioner (AC)
+- TV
+- Heater
+- Music Player
+- Curtains
+- Humidifier
+
+---
+
+## Project Structure
+
+```
+Smart-Voice-Assistant/
+│── app.py
+│── gui.py
+│── server.py
+│── utils.py
+│── voice_control.py
+│── room_log.txt
+│── requirements.txt
+│── README.md
+```
+
+---
+
+## Installation
+
+### Clone the repository
+
+```bash
+git clone <repository-url>
+cd Smart-Voice-Assistant
+```
+
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Or install the libraries manually:
+If needed, install packages manually:
 
 ```bash
-pip install Flask
-pip install SpeechRecognition
-pip install pyttsx3
-pip install PyAudio
-pip install pygame
-pip install schedule
-pip install requests
-pip install beautifulsoup4
-pip install pyautogui
+pip install Flask SpeechRecognition pyttsx3 PyAudio pygame schedule requests beautifulsoup4 pyautogui
 ```
-
-**Note:** Tkinter is included with most standard Python installations. If it is missing, install the appropriate Tkinter package for your operating system.
 
 ---
 
-# Build Instructions
+## Running the Project
 
-Open the Terminal or Command Prompt and navigate to the project directory:
-
-```bash
-cd "Home_Automation_System/"
-```
-
-Run the application using:
+Start the application using:
 
 ```bash
 python app.py
 ```
 
-The application automatically:
+The application will automatically:
 
-* Starts the Flask backend server.
-* Launches the Tkinter GUI.
-* Starts the room environment simulation.
-* Enables voice-controlled smart home automation.
+- Launch the Tkinter GUI
+- Start the Flask backend
+- Enable voice assistant
+- Begin room environment simulation
 
 ---
 
-# Voice Assistant Setup
+## Voice Commands
 
-The application uses your computer's microphone for recognizing voice commands.
+Example voice commands:
 
-Ensure that:
+- Turn on the light
+- Turn off the fan
+- Turn on the TV
+- Turn off the AC
+- Set temperature to 24 degrees
+- Set humidity to 60%
+- Enable Auto Mode
+- Play music
+- Stop music
+- What is today's date?
+- What is the current time?
 
-* A working microphone is connected.
-* Internet connectivity is available for Speech Recognition.
-* Speaker or headphones are available for Text-to-Speech responses.Ride Sharing App (C++)
+---
 
-  This project is a simple ride sharing application implemented in C++. It supports:
+## Auto Mode
 
-  * **Admin Functionalities:** Managing user and driver details and viewing trip information.
-  * **User Functionalities:** User/driver signup, login, and ride booking.
-  * **Ride Booking:** Displays available drivers, calculates fares with discounts, and processes payments (via cash or online).
-  * **Distance Calculation:** Uses a Maps API (via cURL) combined with the [nlohmann/json](https://github.com/nlohmann/json) library for geocoding and distance matrix operations.
-  * **File Handling:** Stores credentials, driver lists, and trip details in text files.
+Auto Mode automatically controls:
 
-  ## Requirements
+- Air Conditioner
+- Fan
+- Heater
+- Humidifier
 
-  * **C++17 or later**
-  * [cURL](https://curl.se/) library
-  * [nlohmann/json](https://github.com/nlohmann/json) header-only JSON library
+based on the target room temperature and humidity.
 
-  > **Note:** The JSON library is included as a header file (`include/json.hpp`) in this project. If you plan to use or update the library independently, ensure that you download the latest version from its [GitHub repository](https://github.com/nlohmann/json).
-
-  ## Setup and Installation
-
-  1. **Clone or Download the Project:**
-
-     * Ensure that the project directory contains the following key files:
-
-       * `Ride_Booking_App.cpp`
-       * `UserAccount.h`
-       * `BookRide.h`
-       * `distance.h`
-       * `include/json.hpp` *(nlohmann/json header-only library)*
-       * `path.txt` *(Build instructions and API key configuration)*
-  2. **Install Dependencies on Mac:**
-
-     * **cURL:** You can install cURL using Homebrew if not already available:
-
-       ```
-       brew install curl
-       ```
-     * **JSON Library:** Since the JSON parser is header-only and already included in the repository (under the `include` folder), no separate installation is necessary. However, ensure that the include path is correctly set when compiling.
-  3. **Build Instructions:**
-
-     * Open the Terminal and navigate to the project directory:
-
-       ```
-       cd "/Users/Desktop/Ride Sharing App(c++)/"
-       ```
-     * Compile the project with the following command. The `-I` flag should point to the directory containing `json.hpp` if it is not in your system include paths.
-
-       ```
-       g++ -std=c++17 Ride_Booking_App.cpp -o Ride_booking_App -I/usr/local/include -L/usr/local/lib -lcurl
-       ```
-
-       > **Tip:** If you are using the included version of nlohmann/json, you might update the include path to point to your local `include` folder:
-       >
-       > ```
-       > g++ -std=c++17 Ride_Booking_App.cpp -o Ride_booking_App -I"./include" -L/usr/local/lib -lcurl
-       > ```
-  4. **Run the Application:**
-
-     * Execute the compiled binary:
-
-       ```
-       ./Ride_booking_App
-       ```
-
-  ## API Key and Maps API Setup
-
-  * The project uses a Maps API for geolocation services. The API key is defined in the source files (e.g., in `distance.h` and `path.txt`).
-  * **Configuration:**
-
-    * Update the placeholder URL and API key in your source code if necessary.
-    * Ensure that your API key has the appropriate permissions for geocoding and distance matrix requests.
-
-  ## Project File Structure
-
-  * **Ride_Booking_App.cpp:** Main application entry point.
-  * **UserAccount.h:** Classes for user and admin account management.
-  * **BookRide.h:** Classes for ride booking logic, payment processing, and fare calculation.
-  * **distance.h:** Functions using cURL and nlohmann/json to interact with the Maps API.
-  * **include/json.hpp:** Header-only JSON parser (nlohmann/json).
-  * **path.txt:** Contains build instructions, API key, and endpoint URLs.
-
-  ## Additional Notes
-
-  * **JSON Library Setup:**
-    The [nlohmann/json](https://github.com/nlohmann/json) library is header-only and requires no additional linking. Simply include `json.hpp` in your project as done in `distance.h`. If you later wish to update the JSON library, replace this header with the latest version from its GitHub repository.
-  * **cURL and API Communication:**
-    The project uses cURL to send HTTP requests to the Maps API. Ensure you have the cURL development package installed and correctly linked during compilation.
-  * **Platform Specifics (Mac):**
-    The provided build instructions and terminal commands are specific to macOS. Adjust paths accordingly for different environments.
+---
 
 ## Flask API
 
-The application includes a lightweight Flask server that exposes endpoints for retrieving the current room state and controlling devices programmatically.
+The application provides REST API endpoints to:
+
+- Retrieve device status
+- Turn devices ON/OFF
+- Monitor room conditions
 
 ---
 
-# Platform Support
+## Activity Logging
 
-The project can be executed on:
+All important events are stored in:
 
-* Windows
-* Linux
-* macOS
+```
+room_log.txt
+```
 
-Ensure that Python, microphone drivers, and all required Python packages are installed before running the application.
+The log includes:
+
+- Voice commands
+- Device status changes
+- Temperature updates
+- Humidity updates
+- Scheduled tasks
+- System events
+
+---
+
+## Requirements
+
+- Python 3.9 or later
+- Working Microphone
+- Speaker or Headphones
+- Internet connection (for Speech Recognition)
+
+---
+
+## Future Enhancements
+
+- IoT hardware integration
+- Mobile application
+- User authentication
+- Cloud connectivity
+- AI-powered voice assistant
+- Smart energy monitoring
+
+---
+
+## Platform Support
+
+This project is compatible with the following operating systems:
+
+- Windows
+- Linux
+- macOS
+
+Before running the application, ensure that:
+- Python 3.9 or later is installed.
+- All required dependencies from `requirements.txt` are installed.
+- A working microphone and speaker/headphones are available for voice interaction.
+- An internet connection is available for Speech Recognition functionality.
+
+
+## Author
+
+**Yekkanti Vamsi Krishna Reddy**
+
+GitHub: https://github.com/your-github-username
+
+---
+
+## License
+
+This project is developed for educational and learning purposes.
